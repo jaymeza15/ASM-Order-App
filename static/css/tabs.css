@@ -1,0 +1,50 @@
+.tabs-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e3e3e3;
+}
+
+.tab-group {
+    display: flex;
+    gap: 8px;
+}
+
+.workflow-group {
+    margin-left: 40px;
+    margin-right: auto;
+}
+
+.removed-group {
+    margin-left: auto;
+}
+
+.tab-btn {
+    padding: 10px 16px;
+    border: none;
+    background: #e9eef7;
+    color: #1a1a1a;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.tab-btn:hover {
+    background: #dbe7fb;
+}
+
+.active-tab {
+    background: #0057b8;
+    color: white;
+}
+
+.removed-tab {
+    background: #d9534f;
+    color: black;
+}
+
+.removed-tab:hover {
+    background: #c9302c;
+}

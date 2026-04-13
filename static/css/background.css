@@ -1,0 +1,19 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #183c5c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.app-container {
+    width: 85%;
+    min-height: 85vh;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-sizing: border-box;
+}

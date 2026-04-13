@@ -1,0 +1,37 @@
+
+Priority:     Date/Time(30%), Company(40%), Email(30%)
+Incoming: 	  Date/Time(20%), Sender(30%), Subject(30%), Email(20%)
+
+Quote: 		  Date/Time(25%), Type(10%), Company/Name(35%), P.O(10%), #Pieces(10%), Liner(10%)
+Hold: 		  Date/Time(15%), Type(10%), Company/Name(30%), P.O(10%), #Pieces(10%), Liner(10%), Reason(15%)
+Submitted: 	  Date/Time(15%), Type(10%), Company/Name(30%), P.O(10%), #Pieces(10%), Liner(10%), Deadline(15%)
+In Progress:  Date/Time(15%), Type(10%), Company/Name(30%), P.O(10%), #Pieces(10%), Liner(10%), Deadline(15%)
+Ready: 		  Date/Time(15%), Type(10%), Company/Name(30%), P.O(10%), #Pieces(10%), Liner(10%), Deadline(15%)
+Completed:    Date/Time(15%), Type(10%), Company/Name(30%), P.O(10%), #Pieces(10%), Liner(10%), Deadline(15%)
+Removed: 	  Date/Time(30%), Company(40%), Email(30%)
+
+
+
+
+
+
+
+Status: Priority, Incoming, Quote, Hold, Submitted, In Progress, Ready, Completed, Removed (if order maually entered they cant choosed email status, otherwise changes has it moves thruogh the workflow)
+Date/Time Received: MM/DD - HH:MM (email receieved or manually entered when entering an order)
+Type: FAB, STOCK, BOTH (choose)
+Company: Company Name or Customer Name (priority is set, otheriwse manual)
+Sender Email: email address(entered manually or from  emailbox)
+Subject: subject from email (only from email)
+P.O: P.O. number or location (manual)
+#Pieces: Number of pieces or approximation (manual)
+Metal: Galv 26, Galv 24, S.S, Alum, MIXED (choose)
+Liner: 1/2L, 1L, NL (choose)
+Price: Price set before taxes (Manual)
+Deadline: Date and time they plan on coming in (manual)
+Date Completed: (when status changes its set)
+Date Picked Up: (when status changes its set)
+Entry: (email or manual, only 2 options)
+Notes: (if anything needs to be stated)
+
+
+

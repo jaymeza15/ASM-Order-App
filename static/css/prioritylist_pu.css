@@ -1,0 +1,203 @@
+.popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.hidden {
+    display: none;
+}
+
+.priority-popup-box {
+    width: 85vw;
+    height: 85vh;
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.priority-popup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.priority-popup-header h2 {
+    margin: 0;
+}
+
+.close-btn {
+    border: none;
+    background: #c62828;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.priority-popup-body {
+    flex: 1;
+    display: flex;
+    gap: 20px;
+    min-height: 0;
+}
+
+.company-panel {
+    width: 40%;
+    border: 1px solid #d9d9d9;
+    border-radius: 10px;
+    padding: 15px;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.employee-panel {
+    width: 60%;
+    border: 1px solid #d9d9d9;
+    border-radius: 10px;
+    padding: 15px;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.company-panel h3,
+.employee-panel h3 {
+    margin-top: 0;
+}
+
+.nested-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.company-item {
+    padding: 12px;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: 0.15s ease;
+}
+
+.company-item:hover {
+    background: #f3f7ff;
+}
+
+.active-company {
+    background: #dbe9ff;
+    border-color: #7aa7ff;
+    font-weight: bold;
+}
+
+.employee-item {
+    padding: 12px;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    background: #fafafa;
+}
+
+.employee-name {
+    margin-bottom: 6px;
+}
+
+.employee-info {
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+
+.panel-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.panel-title-row h3 {
+    margin: 0;
+}
+
+.add-btn {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background: #0057b8;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.add-btn:hover {
+    background: #004494;
+}
+
+
+.sub-popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1200;
+}
+
+.sub-popup-content {
+    width: 420px;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.sub-popup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.sub-popup-header h3 {
+    margin: 0;
+}
+
+.sub-popup-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.popup-input {
+    padding: 10px;
+    border: 1px solid #cfcfcf;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.save-btn {
+    margin-top: 10px;
+    border: none;
+    background: #0057b8;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.save-btn:hover {
+    background: #004494;
+}
+

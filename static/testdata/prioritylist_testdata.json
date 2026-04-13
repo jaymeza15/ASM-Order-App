@@ -1,0 +1,202 @@
+[
+    {
+        "company": "Atlas Steel Works",
+        "employees": [
+            {
+                "name": "Michael Torres",
+                "phone": "555-201-1001",
+                "email": "mtorres@atlassteel.com"
+            },
+            {
+                "name": "Sarah Nguyen",
+                "phone": "555-201-1002",
+                "email": "snguyen@atlassteel.com"
+            },
+            {
+                "name": "Daniel Brooks",
+                "phone": "555-201-1003",
+                "email": "dbrooks@atlassteel.com"
+            }
+        ]
+    },
+    {
+        "company": "Blue Ridge Fabrication",
+        "employees": [
+            {
+                "name": "Emma Collins",
+                "phone": "555-202-1001",
+                "email": "ecollins@blueridgefab.com"
+            },
+            {
+                "name": "James Rivera",
+                "phone": "555-202-1002",
+                "email": "jrivera@blueridgefab.com"
+            },
+            {
+                "name": "Olivia Parker",
+                "phone": "555-202-1003",
+                "email": "oparker@blueridgefab.com"
+            }
+        ]
+    },
+    {
+        "company": "Titan Industrial Supply",
+        "employees": [
+            {
+                "name": "Ethan Cooper",
+                "phone": "555-203-1001",
+                "email": "ecooper@titanindustrial.com"
+            },
+            {
+                "name": "Sophia Reed",
+                "phone": "555-203-1002",
+                "email": "sreed@titanindustrial.com"
+            },
+            {
+                "name": "Lucas Bennett",
+                "phone": "555-203-1003",
+                "email": "lbennett@titanindustrial.com"
+            }
+        ]
+    },
+    {
+        "company": "Metro Welding Group",
+        "employees": [
+            {
+                "name": "Mason Kelly",
+                "phone": "555-204-1001",
+                "email": "mkelly@metroweld.com"
+            },
+            {
+                "name": "Ava Flores",
+                "phone": "555-204-1002",
+                "email": "aflores@metroweld.com"
+            },
+            {
+                "name": "Noah Price",
+                "phone": "555-204-1003",
+                "email": "nprice@metroweld.com"
+            }
+        ]
+    },
+    {
+        "company": "Precision Metals Inc",
+        "employees": [
+            {
+                "name": "Liam Foster",
+                "phone": "555-205-1001",
+                "email": "lfoster@precisionmetals.com"
+            },
+            {
+                "name": "Chloe Morgan",
+                "phone": "555-205-1002",
+                "email": "cmorgan@precisionmetals.com"
+            },
+            {
+                "name": "Benjamin Ward",
+                "phone": "555-205-1003",
+                "email": "bward@precisionmetals.com"
+            }
+        ]
+    },
+    {
+        "company": "Northline Manufacturing",
+        "employees": [
+            {
+                "name": "Henry Russell",
+                "phone": "555-206-1001",
+                "email": "hrussell@northline.com"
+            },
+            {
+                "name": "Grace Bell",
+                "phone": "555-206-1002",
+                "email": "gbell@northline.com"
+            },
+            {
+                "name": "Samuel Cook",
+                "phone": "555-206-1003",
+                "email": "scook@northline.com"
+            }
+        ]
+    },
+    {
+        "company": "Prime Structural Systems",
+        "employees": [
+            {
+                "name": "Jack Murphy",
+                "phone": "555-207-1001",
+                "email": "jmurphy@primestructural.com"
+            },
+            {
+                "name": "Ella Bailey",
+                "phone": "555-207-1002",
+                "email": "ebailey@primestructural.com"
+            },
+            {
+                "name": "Sebastian Gray",
+                "phone": "555-207-1003",
+                "email": "sgray@primestructural.com"
+            }
+        ]
+    },
+    {
+        "company": "Everest Equipment Co",
+        "employees": [
+            {
+                "name": "Logan Sanders",
+                "phone": "555-208-1001",
+                "email": "lsanders@everestequip.com"
+            },
+            {
+                "name": "Scarlett Hayes",
+                "phone": "555-208-1002",
+                "email": "shayes@everestequip.com"
+            },
+            {
+                "name": "Owen Bryant",
+                "phone": "555-208-1003",
+                "email": "obryant@everestequip.com"
+            }
+        ]
+    },
+    {
+        "company": "Summit Custom Fabricators",
+        "employees": [
+            {
+                "name": "Wyatt Jenkins",
+                "phone": "555-209-1001",
+                "email": "wjenkins@summitcustom.com"
+            },
+            {
+                "name": "Hannah Perry",
+                "phone": "555-209-1002",
+                "email": "hperry@summitcustom.com"
+            },
+            {
+                "name": "Levi Powell",
+                "phone": "555-209-1003",
+                "email": "lpowell@summitcustom.com"
+            }
+        ]
+    },
+    {
+        "company": "IronCore Logistics",
+        "employees": [
+            {
+                "name": "Nathan Long",
+                "phone": "555-210-1001",
+                "email": "nlong@ironcorelogistics.com"
+            },
+            {
+                "name": "Zoe Peterson",
+                "phone": "555-210-1002",
+                "email": "zpeterson@ironcorelogistics.com"
+            },
+            {
+                "name": "Caleb Hughes",
+                "phone": "555-210-1003",
+                "email": "chughes@ironcorelogistics.com"
+            }
+        ]
+    }
+]
